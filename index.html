@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design & Optimization</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    color:white;
+}
+
+/* 3D Background */
+spline-viewer{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index:-1;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+    z-index:10;
+}
+
+nav h2{
+    font-weight:600;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00c6ff;
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    font-weight:700;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+    max-width:600px;
+}
+
+/* Sections */
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:40px;
+}
+
+/* Glass Cards */
+.card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:15px;
+    margin-bottom:30px;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.card ul{
+    margin-top:15px;
+}
+
+.card ul li{
+    margin-bottom:10px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(0,0,0,0.6);
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+    }
+    nav ul{
+        margin-top:10px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.58/build/spline-viewer.js"></script>
+<spline-viewer url="https://prod.spline.design/87sgx7DoGL0pRMMQ/scene.splinecode"></spline-viewer>
+
+<!-- Navbar -->
+<nav>
+    <h2>Design & Optimization</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#design">Design</a></li>
+        <li><a href="#optimization">Optimization</a></li>
+        <li><a href="#applications">Applications</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Innovative Design. Intelligent Optimization.</h1>
+    <p>
+        Creating efficient, high-performance systems through modern design 
+        principles and advanced optimization techniques.
+    </p>
+</div>
+
+<!-- About -->
+<section id="about">
+    <h2 class="section-title">About</h2>
+    <div class="card">
+        Design involves planning and creating systems, structures, or processes.
+        Optimization enhances these designs to achieve maximum efficiency
+        with minimal cost and resources.
+    </div>
+</section>
+
+<!-- Design -->
+<section id="design">
+    <h2 class="section-title">Design Techniques</h2>
+    <div class="card">
+        <ul>
+            <li>Structural Design</li>
+            <li>Software Design</li>
+            <li>UI/UX Design</li>
+            <li>Product Design</li>
+            <li>System Modeling</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Optimization -->
+<section id="optimization">
+    <h2 class="section-title">Optimization Techniques</h2>
+    <div class="card">
+        <ul>
+            <li>Linear Programming</li>
+            <li>Non-Linear Optimization</li>
+            <li>Genetic Algorithms</li>
+            <li>Gradient Descent</li>
+            <li>Simulation-Based Optimization</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Applications -->
+<section id="applications">
+    <h2 class="section-title">Applications</h2>
+    <div class="card">
+        Optimization techniques are widely used in Machine Learning,
+        Engineering, Manufacturing, Business Management, and Artificial Intelligence.
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="card">
+        <p><strong>Name:</strong> Kavin</p>
+        <p><strong>Location:</strong> Tiruchengode</p>
+        <p><strong>Email:</strong> example@email.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Design & Optimization | Created by Kavin
+</footer>
+
+</body>
+</html>
